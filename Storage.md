@@ -151,7 +151,7 @@ database.put(id, jsonObject);
 database.close();
 ``` 
 ***
-Se o caso do seu objeto para o Storage, for com objetos que o gson serializa automaticamente, seja por implementação do próprio gson usando  o método changeGson(Gson), você pode preferir pela Classe AutoStorage, em que não é nescessário extender nada:
+Se o caso do seu objeto para o Storage, for com objetos que o gson serializa automaticamente, seja ou não pela implementação do próprio gson usando  o método changeGson(Gson), você pode preferir pela Classe AutoStorage, em que não é nescessário extender nada:
 ```java 
 AutoStorage<User> userStorage = new AutoStorage<>(database, User.class);
 

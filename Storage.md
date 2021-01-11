@@ -140,6 +140,27 @@ public class UserStorage extends Storage<User> {
 }
 ```
 ***
-Mas ainda não acabou, para database, existe a MemoryDatabase, uma simples que normalmente é ultilizada para armazenamento em conjunto com um storage mas não precisa ser persistida após o encerramento do plugin, como o armazenamento de usuários:
+Mas ainda não acabou, para database, existe a MemoryDatabase, um simples armazenamento que normalmente é ultilizado para armazenamento em conjunto com um storage que não precisa ser persistido após o encerramento do plugin, como o armazenamento de inventários, eventos e etc. 
+As unicas diferençãs são que o método open() cria um banco de dados limpo e o close esvazia.
 
-...
+```java
+MemoryDatabase database = new MemoryDatabase();
+
+database.open();
+database.put(id, jsonObject);
+database.close();
+``` 
+***
+Se o caso do seu objeto para o Storage, for com objetos que o gson serializa automaticamente, seja por implementação do próprio gson usando  o método changeGson(Gson), você pode preferir pela Classe AutoStorage, em que não é nescessário extender nada:
+```java 
+AutoStorage<User> userStorage = new AutoStorage<>(database, User.class);
+
+// Example of user:
+class User {
+  int money;
+  String id;
+  double xp;
+}
+```
+***
+Para um armazenamento efetivo (wait)

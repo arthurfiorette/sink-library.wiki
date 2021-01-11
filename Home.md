@@ -5,7 +5,7 @@ Welcome to the **Sink Library** wiki!
 
 Sumário:
 
-* JavaPlugin
+* [JavaPlugin](https://github.com/Hazork/sink-library/wiki/Java-Plugin)
 * Listener
 * Armazenamento
 * Inventários

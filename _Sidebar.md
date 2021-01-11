@@ -1,3 +1,3 @@
 **Sumary:**
-* [JavaPlugin](https://github.com/Hazork/sink-library/wiki/Java-Plugin)
-* [Listeners](https://github.com/Hazork/sink-library/wiki/Listeners)
+1. [JavaPlugin](https://github.com/Hazork/sink-library/wiki/Java-Plugin)
+2. [Listeners](https://github.com/Hazork/sink-library/wiki/Listeners)

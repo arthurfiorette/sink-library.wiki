@@ -43,24 +43,26 @@ public class CustomHandler implements SinkHelper {
     public void giveItemsAfter5Min(Player sender, ItemStack... items) {
 	try {
 	    			// Inherited from SinkHelper
-	    boolean condition = getYmlFile("tasks.yml").getConfig(true).getBoolean("custom.boolean");
+	    boolean condition = getYmlFile("tasks.yml").getConfig(true)
+		    .getBoolean("custom.boolean");
 
 	    if (condition) {
-
 		Runnable task = () -> {
 		    SpigotServices.giveItens(sender, items);
 		};
 
 		// Inherited from SinkHelper
-		runAsyncTask(task, SpigotServices.asTicks(TimeUnit.MINUTES, 5));
-
+		runAsyncTask(task, 
+			SpigotServices.asTicks(TimeUnit.MINUTES, 5));
 	    } else {
 		// Inherited from SinkHelper
-		log(Level.WARNING, "O player %s não pode executar foo()", sender.getName());
+		log(Level.WARNING, 
+			"O player %s não pode executar foo()", sender.getName());
 	    }
 	} catch (Exception ex) {
 	    // Inherited from SinkHelper
-	    treatException(getClass(), ex, "O player %s não conseguiu executar foo()", sender.getName());
+	    treatException(getClass(), ex,
+		    "O player %s não conseguiu executar foo()", sender.getName());
 	}
     }
 

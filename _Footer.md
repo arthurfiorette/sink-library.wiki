@@ -1,1 +1,1 @@
-Sink Library - Your spigot library for 1.8
+💧⚡🌊 `Sink-library` - A powerful and high-performance tool for building spigot plugins.

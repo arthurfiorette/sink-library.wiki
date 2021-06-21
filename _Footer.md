@@ -1,1 +1,1 @@
-💧⚡🌊 `Sink-library` - A powerful and high-performance tool for building spigot plugins.
+💧⚡🌊 Sink-library - A powerful and high-performance tool for building spigot plugins.
